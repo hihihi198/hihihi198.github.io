@@ -1,0 +1,15 @@
+---
+const NEW_SITE_URL = 'https://blog.ovegetable.top';
+const NEW_SITE_HOST = 'blog.ovegetable.top';
+---
+<section class="deprecation" aria-labelledby="deprecation-title">
+  <p class="deprecation__kicker">Deprecated</p>
+  <h1 id="deprecation-title" class="deprecation__title">This blog has moved</h1>
+  <p class="deprecation__body">
+    This site is deprecated and no longer updated. All content has been migrated to the new blog:
+  </p>
+  <a class="deprecation__link" href={NEW_SITE_URL}>
+    <span>{NEW_SITE_HOST}</span>
+    <span aria-hidden="true">→</span>
+  </a>
+</section>
